@@ -3,102 +3,175 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111111">
-  <meta name="description" content="KASI CUT. South African biltong with big flavour and kasi roots. Discover our three 50 g favourites from Ficksburg.">
+  <meta name="theme-color" content="#0E0D0C">
+  <title>KASI CUT | Biltong, Chilli Bites &amp; Droëwors from Ficksburg</title>
+  <meta name="description" content="KASI CUT is a Ficksburg biltong brand. Meet Taima, Malome and OuLady: pepper biltong, chilli bites and droëwors in 50 g packs. Order online at kasicut.shop.">
   <meta property="og:title" content="KASI CUT | Big flavour. Kasi roots.">
-  <meta property="og:description" content="Meet Taima's Original Pepper, Malome's Chillie Bites and OuLady's Droëwors. From Ficksburg with flavour.">
-  <meta property="og:image" content="/assets/taima-original-pepper.webp">
-  <title>KASI CUT | South African Biltong</title>
+  <meta property="og:description" content="Pepper biltong, chilli bites and droëwors from Ficksburg. Order online at kasicut.shop.">
+  <meta property="og:image" content="https://cdn.shopify.com/s/files/1/0838/6265/1126/files/lineup-scene.jpg?width=1200">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="/styles.css">
   <script src="/site.js" defer></script>
   <script src="/analytics-client.js" defer></script>
-  <style>
-    #contact { scroll-margin-top: 5rem; padding: clamp(3rem, 7vw, 6rem) 5%; }
-    #contact h2 { font-size: clamp(3rem, 8vw, 6rem); margin: 0 0 2rem; }
-    .contact-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.75rem; }
-    .contact-groups section { border-top: 1px solid currentColor; padding-top: 1rem; }
-    .contact-groups h3 { font: inherit; font-weight: 700; margin: 0 0 .4rem; }
-    .contact-groups a { display: flex; align-items: center; min-height: 44px; width: fit-content; color: inherit; text-underline-offset: .22em; }
-    .contact-groups a:hover { color: var(--red); }
-  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="KASI CUT home"><img src="/assets/logo-black.png" alt="KASI CUT" width="158" height="53"></a>
-    <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#flavours">The flavours</a><a href="#story">Our roots</a><a href="#festival">Find us</a><a href="#contact">Contact</a>
+
+  <div class="ticker" aria-label="Store news">
+    <div class="ticker__track">
+      <span>Free delivery around Ficksburg</span><i aria-hidden="true"></i>
+      <span>Orders sent within 24 hours</span><i aria-hidden="true"></i>
+      <span>Mix any 3 packs for R125</span><i aria-hidden="true"></i>
+      <span>Made in Ficksburg</span><i aria-hidden="true"></i>
+      <span aria-hidden="true">Free delivery around Ficksburg</span><i aria-hidden="true"></i>
+      <span aria-hidden="true">Orders sent within 24 hours</span><i aria-hidden="true"></i>
+      <span aria-hidden="true">Mix any 3 packs for R125</span><i aria-hidden="true"></i>
+      <span aria-hidden="true">Made in Ficksburg</span><i aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <header class="header">
+    <a class="header__logo" href="#top" aria-label="KASI CUT home"><img src="/assets/logo-black.png" alt="KASI CUT" width="150" height="50"></a>
+    <nav class="header__nav" aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#fam">The Kasi Fam</a>
+      <a href="#stockists">Stock us</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="#flavours">Explore the range</a>
-    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+    <a class="btn btn--red header__shop" href="https://kasicut.shop/collections/all?utm_source=brand_site&amp;utm_medium=header">Shop now</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
   </header>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <a href="#flavours">The flavours</a><a href="#story">Our roots</a><a href="#festival">Find us</a><a href="#contact">Contact</a>
+    <a href="#story">Our story</a>
+    <a href="#fam">The Kasi Fam</a>
+    <a href="#stockists">Stock us</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn--red" href="https://kasicut.shop/collections/all?utm_source=brand_site&amp;utm_medium=menu">Shop now</a>
   </nav>
+
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> FROM FICKSBURG, SOUTH AFRICA</p>
-        <h1 id="hero-title">BIG FLAVOUR.<br><em>KASI ROOTS.</em></h1>
-        <p class="hero-lead">Your favourite South African meat snacks, with names that feel like home.</p>
-        <a class="button button-dark" href="#flavours">Meet the flavours</a>
-        <div class="hero-foot"><span>01 / 03</span><span>TAIMA’S ORIGINAL PEPPER</span></div>
+      <div class="hero__copy">
+        <p class="chip">Ficksburg born · 3 flavours</p>
+        <h1 id="hero-title">Big flavour.<br><em>Kasi roots.</em></h1>
+        <p class="hero__lead">KASI CUT is a biltong brand from Ficksburg, Free State. Pepper biltong, chilli bites and droëwors, named after the people who raised us.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--red" href="https://kasicut.shop/?utm_source=brand_site&amp;utm_medium=hero">Order online</a>
+          <a class="btn btn--ghost" href="#story">Our story</a>
+        </div>
+        <p class="hero__note">50 g packs from R45 · Free delivery around Ficksburg</p>
       </div>
-      <div class="hero-image" role="img" aria-label="Illustration of original pepper biltong slices in a black bowl"><div class="hero-stamp">KASI<br>CUT<span>50 g</span></div></div>
-    </section>
-
-    <div class="marquee" aria-hidden="true"><div>TAIMA’S ORIGINAL PEPPER <span>✳</span> MALOME’S CHILLIE BITES <span>✳</span> OULADY’S DROËWORS <span>✳</span> BIG FLAVOUR. KASI ROOTS. <span>✳</span></div></div>
-
-    <section class="flavours section-wrap" id="flavours" aria-labelledby="flavours-title">
-      <div class="section-heading"><p class="eyebrow">THE KASI CUT LINEUP</p><h2 id="flavours-title">Pick your<br><em>favourite.</em></h2><p>Three classics. Three personalities. Every pack comes with proper kasi energy.</p></div>
-      <div class="product-grid">
-        <article class="product-card" id="taima">
-          <div class="product-photo"><img src="/assets/taima-original-pepper.webp" alt="Slices of original pepper biltong" loading="lazy"><span class="photo-tag">01 / BILTONG</span></div>
-          <div class="product-info"><div><p class="product-overline">THE ORIGINAL</p><h3>Taima’s<br>Original Pepper</h3><p>Peppery biltong slices with the familiar, savoury bite.</p></div><button type="button" class="detail-button" data-product="taima" aria-label="View Taima's Original Pepper details">View flavour <span aria-hidden="true">+</span></button></div>
-        </article>
-        <article class="product-card" id="malome">
-          <div class="product-photo"><img src="/assets/malome-chilli-bites.webp" alt="Dark, seasoned chilli bites in a bowl" loading="lazy"><span class="photo-tag">02 / CHILLI BITES</span></div>
-          <div class="product-info"><div><p class="product-overline">THE BOLD ONE</p><h3>Malome’s<br>Chillie Bites</h3><p>Seasoned strips with a chilli kick and a proper chew.</p></div><button type="button" class="detail-button" data-product="malome" aria-label="View Malome's Chillie Bites details">View flavour <span aria-hidden="true">+</span></button></div>
-        </article>
-        <article class="product-card" id="oulady">
-          <div class="product-photo"><img src="/assets/oulady-droewors.webp" alt="Droëwors sticks in a dark bowl" loading="lazy"><span class="photo-tag">03 / DROËWORS</span></div>
-          <div class="product-info"><div><p class="product-overline">THE CLASSIC</p><h3>OuLady’s<br>Droëwors</h3><p>Dried sausage sticks made for the snack break.</p></div><button type="button" class="detail-button" data-product="oulady" aria-label="View OuLady's Droëwors details">View flavour <span aria-hidden="true">+</span></button></div>
-        </article>
+      <div class="hero__media">
+        <img src="https://cdn.shopify.com/s/files/1/0838/6265/1126/files/lineup-scene.jpg?width=1400" alt="Taima, Malome and OuLady KASI CUT packs" width="1400" height="1400" fetchpriority="high">
       </div>
-      <p class="range-note">50 g packs. Product imagery is illustrative.</p>
     </section>
 
     <section class="story" id="story" aria-labelledby="story-title">
-      <div class="story-inner"><div class="story-head"><p class="eyebrow">OUR ROOTS</p><h2 id="story-title">FROM THE KASI.<br>FOR THE <em>CRAVING.</em></h2></div><div class="story-copy"><p>KASI CUT is a Ficksburg brand giving South African biltong and dried meat snacks a voice that sounds like us.</p><p>The names are part of the flavour. Taima. Malome. OuLady. You know the people. Now meet the snacks.</p><a href="#flavours">Explore all three flavours</a></div></div>
-      <div class="story-mark" aria-hidden="true">KC</div>
+      <div class="story__head">
+        <p class="label">Our story</p>
+        <h2 id="story-title">From the kasi.<br>For the craving.</h2>
+      </div>
+      <div class="story__body">
+        <p>KASI CUT started in Meqheleng, Ficksburg, with one idea: biltong that sounds like home. Everyone has a Taima, a Malome and an OuLady in their life, so we named our flavours after them.</p>
+        <p>We opened our first stall at the Cherry Youth Festival in November 2026, and Ficksburg showed up. Today you can order online, find us in local shops and bars, or get a monthly box delivered to your door.</p>
+        <ul class="facts">
+          <li><strong>Ficksburg</strong><span>Made and packed here</span></li>
+          <li><strong>50 g</strong><span>Resealable packs</span></li>
+          <li><strong>24 h</strong><span>Orders sent out</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section class="festival section-wrap" id="festival" aria-labelledby="festival-title">
-      <div class="festival-card"><div class="festival-copy"><p class="eyebrow">COME FIND US</p><h2 id="festival-title">SEE YOU AT<br>CHERRY YOUTH<br><em>FESTIVAL.</em></h2><p>28 November 2026. Find the KASI CUT table and meet the full range in person.</p><a class="button button-light" href="/kasi-cut-cherry-youth-festival.ics" download>Save the date</a></div><div class="festival-date" aria-label="28 November"><strong>28</strong><span>NOVEMBER<br>2026</span></div></div>
+    <section class="fam" id="fam" aria-labelledby="fam-title">
+      <div class="section-head">
+        <p class="label">Meet the Kasi Fam</p>
+        <h2 id="fam-title">Three characters.<br>One kasi.</h2>
+      </div>
+      <div class="fam__grid">
+        <article class="card">
+          <a class="card__img" href="https://kasicut.shop/products/taimas-original-pepper?utm_source=brand_site&amp;utm_medium=fam" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0838/6265/1126/files/KASI_CUT_original_pepper_biltong_pouch.png?width=700" alt="" loading="lazy" width="700" height="700"></a>
+          <p class="card__tag">The original</p>
+          <h3>Taima's Original Pepper</h3>
+          <p>Pepper biltong slices, cut for the good moments. Start here if you like your flavour straight up.</p>
+          <a class="card__link" href="https://kasicut.shop/products/taimas-original-pepper?utm_source=brand_site&amp;utm_medium=fam">Shop Taima · R45</a>
+        </article>
+        <article class="card card--hot">
+          <span class="card__badge">No.1 most sold</span>
+          <a class="card__img" href="https://kasicut.shop/products/malomes-chillie-bites?utm_source=brand_site&amp;utm_medium=fam" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0838/6265/1126/files/malome-pack.png?width=700" alt="" loading="lazy" width="700" height="700"></a>
+          <p class="card__tag">The bold one</p>
+          <h3>Malome's Chillie Bites</h3>
+          <p>Seasoned dried beef strips with a chilli kick. Malome knows how to make an entrance.</p>
+          <a class="card__link" href="https://kasicut.shop/products/malomes-chillie-bites?utm_source=brand_site&amp;utm_medium=fam">Shop Malome · R45</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="https://kasicut.shop/products/ouladys-droewors?utm_source=brand_site&amp;utm_medium=fam" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0838/6265/1126/files/0fb38b87-8a52-41fa-aa6b-db3497c183d6.png?width=700" alt="" loading="lazy" width="700" height="700"></a>
+          <p class="card__tag">The classic</p>
+          <h3>OuLady's Droëwors</h3>
+          <p>Dried sausage sticks with that familiar savoury bite. OuLady keeps the crew coming back.</p>
+          <a class="card__link" href="https://kasicut.shop/products/ouladys-droewors?utm_source=brand_site&amp;utm_medium=fam">Shop OuLady · R45</a>
+        </article>
+      </div>
     </section>
 
-    <section class="last-call"><p>THE KASI IS CALLING.</p><h2>WHICH ONE’S<br><em>YOUR PICK?</em></h2><a class="button button-dark" href="#flavours">Choose your flavour</a></section>
-    <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">CONTACT KASI CUT</h2>
-      <div class="contact-groups">
-        <section><h3>WhatsApp</h3>
-          <a href="https://wa.me/27658974018" aria-label="WhatsApp KASI CUT on 065 897 4018">065 897 4018</a>
-          <a href="https://wa.me/27643379551" aria-label="WhatsApp KASI CUT on 064 337 9551">064 337 9551</a>
-        </section>
-        <section><h3>Email</h3>
-          <a href="mailto:info@kasicuts.co.za">info@kasicuts.co.za</a>
-        </section>
-        <section><h3>Follow us</h3>
-          <a href="https://www.instagram.com/kasicuts_official/">Instagram · @kasicuts_official</a>
-          <a href="https://www.facebook.com/share/1KRAxc19v8/">Facebook · KASI CUT</a>
-        </section>
+    <section class="deal" aria-labelledby="deal-title">
+      <div class="deal__copy">
+        <p class="label label--light">Order online</p>
+        <h2 id="deal-title">Mix any 3 packs<br>for <em>R125.</em></h2>
+        <p>6 packs for R240. 10 packs for R370. The discount is added in your cart. First order? Use <strong>FIRSTTIME10</strong> for 10% off 3 packs or more.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--white" href="https://kasicut.shop/collections/all?utm_source=brand_site&amp;utm_medium=deal">Build your mix</a>
+          <a class="btn btn--line" href="https://kasicut.shop/pages/subscribe?utm_source=brand_site&amp;utm_medium=deal">Get a monthly box</a>
+        </div>
+      </div>
+      <ul class="deal__ladder" aria-label="Pack prices">
+        <li><span>1 pack</span><strong>R45</strong></li>
+        <li class="is-hot"><span>3 packs</span><strong>R125</strong></li>
+        <li><span>6 packs</span><strong>R240</strong></li>
+        <li><span>10 packs</span><strong>R370</strong></li>
+      </ul>
+    </section>
+
+    <section class="stock" id="stockists" aria-labelledby="stock-title">
+      <div class="section-head">
+        <p class="label">For shops, bars and spazas</p>
+        <h2 id="stock-title">Sell KASI CUT<br>at your counter.</h2>
+      </div>
+      <div class="stock__body">
+        <p>Shops and bars around the Free State already stock KASI CUT. A snack that sells itself next to the till and goes perfectly with a cold drink.</p>
+        <ul class="ticks">
+          <li>Reseller prices that leave you a good profit on every pack</li>
+          <li>Free delivery and restocks around Ficksburg</li>
+          <li>Mix the three flavours any way you like</li>
+        </ul>
+        <a class="btn btn--dark" href="https://wa.me/27658974018?text=Hi%20KASI%20CUT%2C%20I%27d%20like%20to%20stock%20your%20packs%20at%20my%20shop.">WhatsApp us to stock KASI CUT</a>
+      </div>
+    </section>
+
+    <section class="final" aria-labelledby="final-title">
+      <h2 id="final-title">Which one's<br><em>your pick?</em></h2>
+      <a class="btn btn--red btn--big" href="https://kasicut.shop/?utm_source=brand_site&amp;utm_medium=final">Shop at kasicut.shop</a>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Talk to us</h2>
+      <div class="contact__grid">
+        <div><h3>WhatsApp</h3><a href="https://wa.me/27658974018">065 897 4018</a><a href="https://wa.me/27643379551">064 337 9551</a></div>
+        <div><h3>Email</h3><a href="mailto:info@kasicut.shop">info@kasicut.shop</a></div>
+        <div><h3>Follow us</h3><a href="https://www.instagram.com/kasicuts_official/">Instagram · @kasicuts_official</a><a href="https://www.facebook.com/share/1KRAxc19v8/">Facebook · KASI CUT</a></div>
+        <div><h3>Online shop</h3><a href="https://kasicut.shop/?utm_source=brand_site&amp;utm_medium=contact">kasicut.shop</a></div>
       </div>
     </section>
   </main>
-  <footer class="footer"><img src="/assets/logo-white.png" alt="KASI CUT" width="160" height="54"><p>Big flavour. Kasi roots.</p><div><span>FICKSBURG, SOUTH AFRICA</span><button type="button" id="share-site">Share this site</button></div><small>© <span id="year">2026</span> KASI CUT. <a class="footer-stats" href="/stats.html">Live stats</a></small></footer>
 
-  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title"><button type="button" class="dialog-close" id="dialog-close" aria-label="Close product details">×</button><img id="dialog-image" src="" alt=""><div class="dialog-body"><p class="eyebrow" id="dialog-type"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-meta"><span>PACK SIZE</span><strong>50 g</strong></div><button type="button" class="button button-dark" id="share-product">Share this flavour</button></div></dialog>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="footer">
+    <img src="/assets/logo-white.png" alt="KASI CUT" width="160" height="54">
+    <p class="footer__tag">Big flavour. Kasi roots.</p>
+    <p class="footer__meta">Ficksburg, Free State · © <span id="year">2026</span> KASI CUT · <a href="https://kasicut.shop/pages/privacy-policy">Privacy</a> · <a href="/stats.html">Live stats</a></p>
+    <div class="footer__word" aria-hidden="true">KASI CUT</div>
+  </footer>
 </body>
 </html>
